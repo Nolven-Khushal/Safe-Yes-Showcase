@@ -15,6 +15,13 @@ All examples in this repository use invented data.
 - How much they pay in a typical month.
 - With too little history, it does not guess: the owner decides.
 
+## The second opinion
+- Estimates the chance that part of an order is still unpaid 30 days after it falls due, with the main reasons.
+- Learns from the business's own past bills (logistic regression) and is tested on newer bills it never saw.
+- Never changes the Yes or No from the rules.
+- A report card: balance match against the books, AUC and KS, what each way of deciding would have cost, and what moves the estimate.
+- Shows no number without enough history, and says when an order is bigger than anything it has seen.
+
 ## Seeing the whole book
 - Money to collect, overdue, days to get paid, collection strength.
 - Ageing, billed against collected, money expected in, who is slipping.

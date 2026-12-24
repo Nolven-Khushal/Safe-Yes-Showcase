@@ -5,7 +5,7 @@
 
 > **This is a showcase.** The source code is private, and every screen, clip and video here uses **invented sample data**: made-up customers, bills and payments. It is a proof of concept.
 
-Businesses that sell on credit decide every day whether to send the next order. Safe Yes reads the invoices, receipts and credit notes and answers **Yes**, **Yes, but**, **No** or **Owner decides**, with the working shown. It uses fixed rules and ordinary arithmetic, not AI.
+Businesses that sell on credit decide every day whether to send the next order. Safe Yes reads the invoices, receipts and credit notes and answers **Yes**, **Yes, but**, **No** or **Owner decides**, with the working shown. Fixed rules make the decision. Beside it, a small statistical model learned from the past bills estimates the chance of late payment. There is no generative AI in it.
 
 ## Watch it
 
@@ -13,6 +13,8 @@ Businesses that sell on credit decide every day whether to send the next order. 
 
 **[Full tour, 1 min 23 s](video/Safe-Yes-tour.mp4)**, recorded from the running app.
 **[Short vertical cut, 54 s](video/Safe-Yes-short.mp4)**.
+
+Both videos were recorded before the report card and the late-payment estimate were added.
 
 ## In motion
 
@@ -23,6 +25,17 @@ Businesses that sell on credit decide every day whether to send the next order. 
 **Tap a score ring and the customer's card comes forward**
 
 ![A score ring turning into a 3D card with a QR code on the back](gifs/score-ring-to-card.gif)
+
+## How far to trust it
+
+![The report card: balances against the books, then results on bills the model never saw](screenshots/report-card.jpg)
+
+- **Balances first:** each customer's dues are compared with the books. A mismatch marks the answers unconfirmed.
+- **Tested on unseen bills:** it learns from older bills and is checked on newer ones (AUC and KS), next to how the rules did.
+- **Mistakes in money:** what it would have cost to say yes to everyone, to follow the rules, or to follow the estimate.
+- **It can say "not enough history"** and shows no number then.
+
+The figures in the picture come from invented bills, so they show how the page works, not how accurate the method is.
 
 ## Alone, or inside your ERP
 
@@ -58,10 +71,10 @@ flowchart LR
 | What | Credit control for businesses that sell on credit |
 | Built with | Plain HTML, CSS and JavaScript, no outside libraries. Node for the optional web service |
 | Your data | The app keeps it in your browser and uploads nothing |
-| Tested | 17 automated tests of the rules, the import, the QR code and the plug-in |
+| Tested | 24 automated tests of the rules, the learned estimate, the import, the QR code and the plug-in |
 | Status | Working proof of concept |
 | Not done yet | Not tried on a real company's export or connected to a real ERP. No logins or multi-user |
-| Limits | The order limits are editable starting settings, not tested credit policy. The certificate is from your own books, not a credit rating |
+| Limits | The order limits are editable starting settings, not tested credit policy. The estimate has not been tested on any real company's data. The certificate is from your own books, not a credit rating |
 | Pictures | The shopfront and background art are AI-generated |
 | Source | Private |
 
