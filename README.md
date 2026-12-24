@@ -26,6 +26,12 @@ Both videos were recorded before the report card and the late-payment estimate w
 
 ![A score ring turning into a 3D card with a QR code on the back](gifs/score-ring-to-card.gif)
 
+## Scan it, then unlock it
+
+<p align="center"><img src="screenshots/phone-card.jpg" alt="The locked page and the opened record on a phone" width="620"></p>
+
+The record travels inside the QR code, encrypted. Scanning opens a phone page that asks for a passcode; without it there is nothing to read. The app makes the code for every customer it imports. Sample data shown.
+
 ## How far to trust it
 
 ![The report card: balances against the books, then results on bills the model never saw](screenshots/report-card.jpg)
@@ -57,7 +63,7 @@ flowchart LR
 <table>
 <tr><td width="50%"><b>What is owed, what is late, who to chase</b><br><img src="screenshots/overview.jpg"></td><td width="50%"><b>Yes, with the amount</b><br><img src="screenshots/yes.jpg"></td></tr>
 <tr><td><b>Yes, but collect the old money first</b><br><img src="screenshots/yes-but.jpg"></td><td><b>No, with the reason</b><br><img src="screenshots/no.jpg"></td></tr>
-<tr><td><b>A card for every customer</b><br><img src="screenshots/card.jpg"></td><td><b>QR code with their payment record</b><br><img src="screenshots/card-qr.jpg"></td></tr>
+<tr><td><b>A card for every customer</b><br><img src="screenshots/card.jpg"></td><td><b>A locked QR code for their record</b><br><img src="screenshots/card-qr.jpg"></td></tr>
 <tr><td><b>A payment record certificate</b><br><img src="screenshots/certificate.jpg"></td><td><b>Customers, scored and sorted</b><br><img src="screenshots/customers.jpg"></td></tr>
 <tr><td><b>A messy export, understood</b><br><img src="screenshots/import.jpg"></td><td><b>Invoices, receipts and credit notes</b><br><img src="screenshots/invoices.jpg"></td></tr>
 </table>
@@ -71,7 +77,7 @@ flowchart LR
 | What | Credit control for businesses that sell on credit |
 | Built with | Plain HTML, CSS and JavaScript, no outside libraries. Node for the optional web service |
 | Your data | The app keeps it in your browser and uploads nothing |
-| Tested | 24 automated tests of the rules, the learned estimate, the import, the QR code and the plug-in |
+| Tested | 25 automated tests of the rules, the learned estimate, the import, the locked QR code and the plug-in |
 | Status | Working proof of concept |
 | Not done yet | Not tried on a real company's export or connected to a real ERP. No logins or multi-user |
 | Limits | The order limits are editable starting settings, not tested credit policy. The estimate has not been tested on any real company's data. The certificate is from your own books, not a credit rating |

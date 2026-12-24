@@ -33,7 +33,7 @@ All examples in this repository use invented data.
 
 ## Card and certificate
 - A score ring that opens into a 3D customer card.
-- A QR code carrying the payment record.
+- A QR code that opens a phone page for that customer. The record inside is encrypted and needs a passcode.
 - A printable certificate of payment record.
 
 ## Inside an ERP
